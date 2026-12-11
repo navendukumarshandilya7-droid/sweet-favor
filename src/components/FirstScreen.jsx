@@ -41,7 +41,7 @@ export default function FirstScreen({ onNext }) {
                     transition={{ delay: 0.3, duration: 0.8 }}
                     className="text-5xl md:text-6xl text-center mb-6 max-w-3xl text-balance leading-tight text-foreground font-medium"
                 >
-                    I want to say something
+                    I want to say something Lakshee
                     <span className="block text-primary">to you</span>
                 </motion.h1>
 
